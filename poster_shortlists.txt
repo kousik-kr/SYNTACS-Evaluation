@@ -1,0 +1,24 @@
+Shortlist 1: Top posters by weighted average grade (top 8 with tie handling)
+Poster 49 -> Weighted Average Grade: 37.00 (Raw Average: 36.00)
+Poster 19 -> Weighted Average Grade: 35.67 (Raw Average: 34.67)
+Poster 51 -> Weighted Average Grade: 35.33 (Raw Average: 35.00)
+Poster 34 -> Weighted Average Grade: 35.17 (Raw Average: 34.33)
+Poster 14 -> Weighted Average Grade: 34.83 (Raw Average: 34.67)
+Poster 6 -> Weighted Average Grade: 34.67 (Raw Average: 34.00)
+Poster 48 -> Weighted Average Grade: 34.17 (Raw Average: 34.00)
+Poster 29 -> Weighted Average Grade: 33.83 (Raw Average: 33.67)
+Poster 12 -> Weighted Average Grade: 33.50 (Raw Average: 33.33)
+Poster 32 -> Weighted Average Grade: 33.50 (Raw Average: 32.67)
+Poster 53 -> Weighted Average Grade: 33.50 (Raw Average: 33.33)
+
+Shortlist 2: Category winners by nomination count
+Category 1 Winners:
+  Poster 6 -> Nominations: 3, Average Grade: 34.00
+Category 2 Winners:
+  Poster 34 -> Nominations: 3, Average Grade: 34.33
+Category 3 Winners:
+  Poster 24 -> Nominations: 3, Average Grade: 32.67
+Category 4 Winners:
+  Poster 19 -> Nominations: 2, Average Grade: 34.67
+  Poster 32 -> Nominations: 2, Average Grade: 32.67
+  Poster 49 -> Nominations: 2, Average Grade: 36.00
